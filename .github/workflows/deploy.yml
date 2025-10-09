@@ -14,17 +14,13 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: Checkout your repository
         uses: actions/checkout@v4
-
-      - name: Setup pnpm
-        uses: pnpm/action-setup@v4
 
       - name: Install, build, and upload site
         uses: withastro/action@v3
         with:
-          package-manager: pnpm@9
-
+          package-manager: pnpm@9.14.4   # 👈 Chỉ định pnpm đúng version
 
   deploy:
     needs: build
