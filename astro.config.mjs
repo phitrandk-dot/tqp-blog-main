@@ -41,7 +41,7 @@ export default defineConfig({
   },
   
   site: "https://phitrandk-dot.github.io/",
-  base: "/",
+  base: "/tqp-blog-main/",
   trailingSlash: "always",
 
   /*image: {
