@@ -23,4 +23,4 @@ Một số chủ đề được mình khai thác để viết blog gồm:
 - Cùng đi: mình là người thích xê dịch, lang thang và khám phá sau đó sẽ tổng hợp những hành trình khám phá, những địa điểm du lịch, những kinh nghiệm thực tế thành những bài chia sẻ, hi vọng nó có giá trị tham khảo với bạn.
 - Cùng đọc: một thú vui nho nhỏ của mình giúp thư giãn là đọc sách, tiểu thuyết, truyện,.. mình sẽ tổng hợp cảm nhận cá nhân sau khi hoàn thành một quyển sách để bạn có thể tham khảo, lựa chọn.
 - Cùng nghe: ngoài đọc sách giấy mình còn nghe podcast, nghe truyện audio. Nếu bạn có cùng sở thích, cùng gu có thể nghe cùng mình.
-- Cùng viết: nghe nhiều, đọc nhiều, đi cũng nhiều, giờ là lúc nên nặt bút viết lại những trải nghiệm, những cảm nhận cá nhân, những góc nhìn mới và những câu chuyện thú vị trong hành trình cuộc sống này.
+- Cùng viết: nghe nhiều, đọc nhiều, đi cũng nhiều, giờ là lúc nên đặt bút viết lại những trải nghiệm, những cảm nhận cá nhân, những góc nhìn mới và những câu chuyện thú vị trong hành trình cuộc sống này.

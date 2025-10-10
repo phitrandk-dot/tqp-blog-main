@@ -16,12 +16,12 @@ export const siteConfig: SiteConfig = {
 	},
 	banner: {
 		enable: true,
-		src: "https://i.postimg.cc/DwZkVDSy/ntv1.jpg", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
+		src: "https://i.postimg.cc/CxVY0WzB/nct3.jpg", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
 		position: "center", // Equivalent to object-position, only supports 'top', 'center', 'bottom'. 'center' by default
 		credit: {
 			enable: true, // Display the credit text of the banner image
 			text: "postimages @phitran.dk", // Credit text to be displayed
-			url: "https://i.postimg.cc/DwZkVDSy/ntv1.jpg", // (Optional) URL link to the original artwork or artist's page
+			url: "https://i.postimg.cc/CxVY0WzB/nct3.jpg", // (Optional) URL link to the original artwork or artist's page
 		},
 	},
 	toc: {
@@ -77,12 +77,12 @@ export const profileConfig: ProfileConfig = {
 		{
 			name: "GitHub",
 			icon: "fa6-brands:github",
-			url: "https://github.com/yCENzh",
+			url: "https://github.com/phitrandk-dot",
 		},
 		{
 			name: "Telegram",
 			icon: "fa6-brands:telegram",
-			url: "https://t.me/yCENzh",
+			url: "https://t.me/Pii_1017",
 		},
 		{
 			name: "Facebook",

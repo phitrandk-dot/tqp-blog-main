@@ -18,7 +18,7 @@ export const LinkPresets: { [key in LinkPreset]: NavBarLink } = {
 		url: '/series/',
 	},
 	[LinkPreset.Friends]: {
-		name: "Bạn bè",
+		name: "Cảm hứng",
 		url: '/friends/',
 	},
 };

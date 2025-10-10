@@ -2,25 +2,25 @@
   {
     "name": "Astro",
     "icon": "https://avatars.githubusercontent.com/u/44914786?s=48&v=4",
-    "description": "The web framework for content-driven websites. ⭐️ Star to support our work!",
-    "url": "https://github.com/withastro/astro"
+    "description": "Khung ngôn ngữ hỗ trợ xây dựng website. Dễ học và xây dựng cho người mới ⭐️ Hỗ trợ nhiều mẫu có sẵn đẹp và chất lượng",
+    "url": "https://astro.build/"
   },
   {
-    "name": "鈴奈咲桜的Blog",
-    "icon": "https://q2.qlogo.cn/headimg_dl?dst_uin=2731443459&spec=0",
-    "description": "愛することを忘れないで",
-    "url": "https://blog.sakura.ink/"
+    "name": "MinivanLife",
+    "icon": "https://yt3.googleusercontent.com/Gq_qIUtrvkGDFONbeeOmywbjmUybVcOI_fmcXnoPXHoYnY3RqRCY7Icgsf36aT2zp45gjX9iXQ=s160-c-k-c0x00ffffff-no-rj",
+    "description": "Kênh Youtube chia sẻ về hành trình khám phá Nhật Bản trên chiếc Minivan Home của đôi bạn trẻ",
+    "url": "https://www.youtube.com/@keibanseikatsu"
   },
   {
-    "name": "yogurtsのblogs",
-    "icon": "https://yogurts.top/img/avatar.webp",
-    "description": "Yogurtsの博客",
-    "url": "https://yogurts.top/"
+    "name": "Chơn Linh",
+    "icon": "https://nguyenthanhlinh.com/wp-content/uploads/2023/10/Ava2023.jpg",
+    "description": "Một blogger đang an trú tại đỉnh núi Tà Lơn – mượn hình ảnh ẩn dụ để mô tả thế giới riêng của một người hướng nội trong thế giới quá mức ồn ào.",
+    "url": "https://nguyenthanhlinh.com/"
   },
   {
-    "name": "fishcpy的小破站",
-    "icon": "https://www.fis.ink/img/logo.png",
-    "description": "非淡泊无以明志，非宁静无以致远",
-    "url": "https://blog.fis.ink"
+    "name": "Lư Hoàng Thông",
+    "icon": "https://yt3.googleusercontent.com/4BXPQGaHOL6Y5BlHZmma9v7QXB6bgi0kwWS2h2WLUrOZekomeaCpDPJAgmWspedZx-hQ9Zx1UJY=s160-c-k-c0x00ffffff-no-rj",
+    "description": "Một solo ride camper người việt, anh và cô mèo 'Nhi' đã giúp nâng tầm trải nghiệm camping ở việt nam trong mắt bạn bè quốc tế",
+    "url": "https://www.youtube.com/@solocamp07"
   }
 ]
