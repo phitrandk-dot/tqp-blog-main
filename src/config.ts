@@ -49,18 +49,18 @@ export const navBarConfig: NavBarConfig = {
 			url: "https://github.com/yCENzh", // Internal links should not include the base path, as it is automatically added
 			external: true, // Show an external link icon and will open in a new tab
 		},*/
-		{
+		/*{
 			name: "开往",
 			url: "https://www.travellings.cn/train.html",
 			external: true,
-		},
+		},*/
 	],
 };
 
 export const profileConfig: ProfileConfig = {
 	avatar: "https://i.postimg.cc/Qt6xrSPr/mcm1.jpg", // Relative to the /src directory. Relative to the /public directory if it starts with '/' 原assets/images/demo-avatar.png,可选https://q2.qlogo.cn/headimg_dl?dst_uin=189563385&spec=0
 	name: "tqp",
-	bio: "Sống là để trải nghiệm. Hãy đi để trải nghiệm cuộc sống",
+	bio: "Sống là để trải nghiệm. Hãy cùng mình học, cùng làm, cùng đi, cùng đọc, cùng nghe, và cùng viết lại những trải nghiệm này",
 	links: [
 		/*{
 			name: "Twitter",
@@ -85,9 +85,9 @@ export const profileConfig: ProfileConfig = {
 			url: "https://t.me/yCENzh",
 		},
 		{
-			name: "开往",
-			icon: "fa6-solid:train-subway",
-			url: "https://www.travellings.cn/train.html",
+			name: "Facebook",
+			icon: "fa6-brands:facebook",
+			url: "https://www.facebook.com/Tranphi2023",
 		},
 	],
 };

@@ -40,8 +40,8 @@ export default defineConfig({
     defaultStrategy: "hover"
   },
   
-  site: "https://phitrandk-dot.github.io",
-  base: "/tqp-blog-main",
+  site: "https://tqp.io.vn",
+  base: "/",
   trailingSlash: "always",
 
   /*image: {

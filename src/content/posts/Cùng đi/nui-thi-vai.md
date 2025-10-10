@@ -1,15 +1,15 @@
 ---
-published: 2025-07-13T00:00:00+00:00
+published: 2024-10-04T22:10:00+00:00
 author: Trần Phi
 title: Hành trình leo núi Thị Vải & cắm trại qua đêm – Kinh nghiệm cho người mới
 description: Núi Thị Vải (huyện Tân Thành, Bà Rịa – Vũng Tàu) là điểm trekking gần Sài Gòn, phù hợp cho người mới muốn thử sức.
 image: https://i.postimg.cc/DwZkVDSy/ntv1.jpg
-category: Leo Núi
+category: Cùng đi
+series: Leo núi
 tags:
-  - nui
-  - nui-thi-vai
-  - leo-nui
-  - cam-trai
+  - nui_thi_vai
+  - leo_nui
+  - cam_trai
 metadata:
   canonical: https://tqp.io.vn/leo-nui/nui-thi-vai
 ---

@@ -6,15 +6,15 @@ export const LinkPresets: { [key in LinkPreset]: NavBarLink } = {
 		url: "/",
 	},
 	[LinkPreset.About]: {
-		name: "Về tôi",
+		name: "Giới thiệu",
 		url: "/about/",
 	},
 	[LinkPreset.Archive]: {
-		name: "Lưu trữ",
+		name: "Dòng thời gian",
 		url: "/archive/",
 	},
 	[LinkPreset.Series]: {
-		name: "Chủ đề",
+		name: "Sê-ri",
 		url: '/series/',
 	},
 	[LinkPreset.Friends]: {
