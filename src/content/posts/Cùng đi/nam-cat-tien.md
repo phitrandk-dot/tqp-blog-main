@@ -14,6 +14,8 @@ metadata:
   canonical: https://tqp.io.vn/kham-pha/nam-cat-tien
 ---
 
+Vườn quốc gia Nam Cát Tiên (Đồng Nai) là một trong những khu bảo tồn thiên nhiên quan trọng, nơi bạn dễ dàng hòa mình vào thiên nhiên hoang sơ, tìm về tĩnh lặng và thử thách bản thân với trekking, đạp xe, camping qua đêm…
+
 Dưới đây là tổng hợp những điểm đến, cung đường, và kinh nghiệm để chuyến đi của bạn (và nhóm bạn) trở nên trọn vẹn hơn.
 
 ## Giới thiệu nhanh
@@ -28,37 +30,37 @@ Dưới đây là tổng hợp những điểm đến, cung đường, và kinh 
 
 Dưới đây là các điểm check-in, cung đường bạn không nên bỏ qua nếu muốn hiểu rõ Nam Cát Tiên hơn:
 
-#### Cây Tùng Cổ Thụ (Tùng cổ thụ)
+### Cây Tùng Cổ Thụ (Tùng cổ thụ)
 
 Mô tả: Là một cây tung rất lớn, tuổi có thể hàng trăm năm, thân to rễ rộng, bộ rễ lan ra phía ngoài — rất có giá trị check-in.
 
 Độ khó/ Lưu ý: Đường tới cây Tùng cổ thụ thường qua đường rừng / đường mòn; nếu trời mưa đường trơn, di chuyển khó hơn. Thời điểm sáng sớm sẽ ít người hơn, cho ảnh đẹp hơn.
 
-#### Cây Si trăm thân
+### Cây Si trăm thân
 
 Mô tả: Loại cây có thân chia nhiều nhánh, nhiều cành, hình ảnh rất đặc trưng cho rừng Nam Cát Tiên.
 
 Độ khó/ Lưu ý: Check-in ổn nếu đi với nhóm; đường qua rừng, có đoạn khó, cần sức để đạp xe / đi bộ; nên sắp xếp thời gian sớm để tránh người đông.
 
-#### Bầu Sấu
+### Bầu Sấu
 
 Mô tả: Vùng đất ngập nước nổi tiếng, nơi sống của cá sấu xiêm — có thể tham quan bằng thuyền, ngắm cảnh thiên nhiên, thú rừng.
 
 Độ khó/ Lưu ý: Hành trình tổng thể từ trung tâm quản lý Nam Cát Tiên khoảng 14 km: ~9 km đầu bằng xe đạp/xe jeep, sau đó ~5 km đường bộ xuyên rừng. Cần mua vé tham quan riêng cho Bầu Sấu
 
-#### Suối ngang đường
+### Suối ngang đường
 
 Mô tả: Một con suối nhỏ chảy cắt ngang con đường đạp xe, chạy xe qua con suối là trải nghiệm thú vị. Một nơi check-in mát mẻ và thư giãn.
 
 Độ khó/ Lưu ý: khi trời mưa suối có thể tràn với lượng nước lớn, đường sẽ ướt & trơn hơn, đi lại chậm và mang đồ khô dự phòng.
 
-#### Thác trời
+### Thác trời
 
 Mô tả: Theo một số người tham quan, có thể là tên gọi “thác trời” nhưng thực tế là đoạn cong lớn của sông, hòa hợp giữa sông, đá và rừng — cảnh thiên nhiên đẹp, nhất là ánh sáng hoàng hôn hoặc sáng sớm.
 
 Độ khó/ Lưu ý: Không phải thác nước đổ mạnh như hy vọng của một số người, nếu mong chờ thác hùng vĩ thì nên chỉnh lại mong đợi.
 
-#### Đường đạp xe xuyên rừng / trekking
+### Đường đạp xe xuyên rừng / trekking
 
 Mô tả: Cung đường từ trung tâm quản lý/cổng rừng tới các điểm như Bầu Sấu, cây Tùng, cây Si,... Trải nghiệm đạp xe qua đường bê tông, tiếp đường đá, đường mòn, rồi trekking qua rừng khi tới gần Bầu Sấu.
 
@@ -82,7 +84,7 @@ Mô tả: Cung đường từ trung tâm quản lý/cổng rừng tới các đi
 
 - Thời gian:
   - Nếu ở qua đêm hãy thuê xe đạp sau 12h trưa bạn sẽ được thuê xe 1 ngày với giá thuê xe 8h
-  - nếu đi về trong ngày, xuất phát sớm để có thời gian đạp xe, check-in mà không vội.
+  - Nếu đi về trong ngày, xuất phát sớm để có thời gian đạp xe, check-in mà không vội.
 
 - Trang phục & dụng cụ: nón, giày chống trượt, quần dài, áo mưa, nước, đèn pin, đồ chống muỗi, chống vắt.
 
@@ -90,17 +92,17 @@ Mô tả: Cung đường từ trung tâm quản lý/cổng rừng tới các đi
 
 ## Gợi ý lịch trình tự túc 2 ngày 1 đêm
 
-#### Ngày 1
+### Ngày 1
 
 - Sáng: Khoản 8h Xuất phát từ Sài Gòn → 11h đến Cổng Nam Cát Tiên, gửi xe, mua vé tham quan -> 12h thuê lều & xe đạp.
 
-- Trưa: cắm trại, ăn nhẹ, nghỉ ngơi.
+- Trưa: hạ trại, ăn nhẹ, nghỉ ngơi.
 
 - Chiều: đạp xe đến suối ngang đường → tiếp tục lên đường đến Thác trời → rừng Bằng Lăng → về lại cây tung cổ thụ vào chiều để chụp ảnh hoàng hôn.
 
 - Tối: nướng, đốt lửa, ngủ trong lều.
 
-#### Ngày 2
+### Ngày 2
 
 - Sáng: dậy sớm → quay lại những điểm check-in còn muốn chụp (ví dụ cây tung, cây si, cây bằng lăng) trước khi đông người.
 

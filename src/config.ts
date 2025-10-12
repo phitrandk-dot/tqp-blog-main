@@ -89,6 +89,11 @@ export const profileConfig: ProfileConfig = {
 			icon: "fa6-brands:facebook",
 			url: "https://www.facebook.com/Tranphi2023",
 		},
+		{
+			name: "Instagram",
+			icon: "fa6-brands:instagram",
+			url: "https://www.instagram.com/obj.et.phi",
+		},
 	],
 };
 
